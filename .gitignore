@@ -1,0 +1,23 @@
+# Godot
+.godot/
+game/bin/*
+!game/bin/.gitkeep
+
+# C++ / CMake
+build/
+out/
+cmake-build-*/
+compile_commands.json
+.cache/
+CMakeUserPresets.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store

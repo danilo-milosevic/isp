@@ -1,0 +1,12 @@
+# Normalize line endings; Godot and the toolchain all handle LF.
+* text=auto eol=lf
+
+*.png  binary
+*.jpg  binary
+*.ogg  binary
+*.wav  binary
+*.ttf  binary
+*.otf  binary
+*.so   binary
+*.dll  binary
+*.dylib binary
